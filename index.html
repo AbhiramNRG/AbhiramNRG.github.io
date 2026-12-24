@@ -139,9 +139,10 @@ footer{margin-top:96px;padding:28px 0 40px;border-top:1px solid var(--line);disp
     <div>
       <p class="kicker mono">// Electrical Engineering Student</p>
       <h1>Abhiram<span>Chollangi</span></h1>
-      <p class="lede">First-year <strong>electrical engineering</strong> student at <strong>UC Davis</strong> who learns by building. I've built an RFID door lock, an ultrasonic radar, a Morse code password lock, and a self-watering plant system on Arduino, while developing an app and starting a business on the side. I'm looking for an internship where I can work on real hardware and learn from engineers who ship it.</p>
+      <p class="lede">First-year <strong>electrical engineering</strong> student at <strong>UC Davis</strong> who learns by building. I've designed and soldered an op-amp amplifier, wired a self-watering plant system, and built an RFID door lock and an ultrasonic radar. I'm looking for a Summer 2027 internship in electrical design, harnessing and assembly, where I can work on real hardware and learn from engineers who ship it.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:achollangi@ucdavis.edu">✉ Email me</a>
+        <a class="btn" href="Abhiram_Chollangi_Resume.pdf" target="_blank" rel="noopener">↓ Resume (PDF)</a>
         <button class="btn" id="copy" type="button">achollangi@ucdavis.edu</button>
         <span class="copied mono" id="copied">copied</span>
       </div>
@@ -162,53 +163,47 @@ footer{margin-top:96px;padding:28px 0 40px;border-top:1px solid var(--line);disp
   <section id="builds">
     <div class="sh"><span class="n">01</span><h2>Builds</h2></div>
     <div class="cards">
+      <article class="card wide">
+        <span class="tag">Build 01 · Analog circuit</span>
+        <h3>Op-Amp Voltage Amplifier</h3>
+        <p>A voltage amplifier built around an op-amp chip. I designed and simulated the circuit in LTspice, built and soldered it on perfboard, then tested it with a multimeter.</p>
+        <div class="chips"><span>LTspice</span><span>Op-amp</span><span>Perfboard</span><span>Soldering</span><span>Multimeter</span></div>
+      </article>
       <article class="card proj">
-        <video controls playsinline preload="none" poster="videos/morse.jpg"><source src="videos/morse.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="none" poster="irrigation.jpg"><source src="irrigation.mp4" type="video/mp4"></video>
         <div class="pbody">
-          <span class="tag">Build 01 · Arduino</span>
-          <h3>Morse Code Password Lock</h3>
-          <p>A sound-activated lock that listens for short and long sounds and translates them into Morse code dots and dashes in real time. After a brief pause, the Arduino checks the sequence against a stored password. The LCD shows the code as it's entered and then displays "Access Granted" or "Try Again," while LEDs and a buzzer give distinct success and error signals.</p>
-          <div class="chips"><span>Arduino Uno</span><span>HW-485 sound sensor</span><span>I2C LCD</span><span>Passive buzzer</span><span>LEDs</span></div>
+          <span class="tag">Build 02 · Arduino + Wi-Fi</span>
+          <h3>Smart Irrigation System</h3>
+          <p>A Wi-Fi plant monitor that waters the plant automatically. A soil moisture sensor tracks how dry the soil is. When moisture drops below 40%, the Arduino switches a water pump on through a relay. The board also hosts a web page that shows live moisture and pump status, with buttons to turn the pump on or off. The pump runs from its own 9 V battery, which keeps its load off the Arduino.</p>
+          <div class="chips"><span>Arduino Uno R4 WiFi</span><span>Soil moisture sensor</span><span>2-channel relay</span><span>Water pump</span><span>Web server</span></div>
         </div>
       </article>
       <article class="card proj">
-        <video controls playsinline preload="none" poster="videos/rfid.jpg"><source src="videos/rfid.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="none" poster="rfid.jpg"><source src="rfid.mp4" type="video/mp4"></video>
         <div class="pbody">
-          <span class="tag">Build 02 · Arduino</span>
+          <span class="tag">Build 03 · Arduino</span>
           <h3>RFID Access Control System</h3>
           <p>A card-based door entry system. Scanning an RFID card reads its unique ID, which the Arduino checks against an authorized ID. A valid card triggers "Access Granted" and drives a stepper motor to open the lock. LEDs and buzzer beeps give instant feedback, and every scan is logged to the serial monitor.</p>
           <div class="chips"><span>Arduino Uno R4 WiFi</span><span>RFID reader</span><span>Stepper motor</span><span>Buzzer</span><span>C++</span></div>
         </div>
       </article>
       <article class="card proj">
-        <video controls playsinline preload="none" poster="videos/radar.jpg"><source src="videos/radar.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="none" poster="radar.jpg"><source src="radar.mp4" type="video/mp4"></video>
         <div class="pbody">
-          <span class="tag">Build 03 · Arduino + Processing</span>
+          <span class="tag">Build 04 · Arduino + Processing</span>
           <h3>Ultrasonic Radar with Live Display</h3>
           <p>A servo motor sweeps an ultrasonic sensor across a range of angles, and the sensor times its echo pulses to measure the distance to nearby objects. The Arduino streams each angle and distance reading to my laptop, where a radar display draws detected objects live. I adapted the HowToMechatronics radar display in Processing and added automatic serial-port detection.</p>
           <div class="chips"><span>Arduino Uno</span><span>Ultrasonic sensor</span><span>Servo motor</span><span>Processing</span><span>Serial comms</span></div>
         </div>
       </article>
       <article class="card proj">
-        <video controls playsinline preload="none" poster="videos/irrigation.jpg"><source src="videos/irrigation.mp4" type="video/mp4"></video>
+        <video controls playsinline preload="none" poster="morse.jpg"><source src="morse.mp4" type="video/mp4"></video>
         <div class="pbody">
-          <span class="tag">Build 04 · Arduino + Wi-Fi</span>
-          <h3>Smart Irrigation System</h3>
-          <p>A Wi-Fi plant monitor that waters the plant automatically. A soil moisture sensor tracks how dry the soil is. When moisture drops below 40%, the Arduino switches a water pump on through a relay. The board also hosts a web page that shows live moisture and pump status, with buttons to turn the pump on or off.</p>
-          <div class="chips"><span>Arduino Uno R4 WiFi</span><span>Soil moisture sensor</span><span>2-channel relay</span><span>Water pump</span><span>Web server</span></div>
+          <span class="tag">Build 05 · Arduino</span>
+          <h3>Morse Code Password Lock</h3>
+          <p>A sound-activated lock that listens for short and long sounds and translates them into Morse code dots and dashes in real time. After a brief pause, the Arduino checks the sequence against a stored password. The LCD shows the code as it's entered and then displays "Access Granted" or "Try Again," while LEDs and a buzzer give distinct success and error signals.</p>
+          <div class="chips"><span>Arduino Uno</span><span>HW-485 sound sensor</span><span>I2C LCD</span><span>Passive buzzer</span><span>LEDs</span></div>
         </div>
-      </article>
-      <article class="card has-status">
-        <span class="status">In progress</span>
-        <span class="tag">Software</span>
-        <h3>App development</h3>
-        <p>Designing and building my own app from the ground up, including planning the features, writing the code, and testing as I go.</p>
-      </article>
-      <article class="card has-status">
-        <span class="status">In progress</span>
-        <span class="tag">Entrepreneurship</span>
-        <h3>Founder, independent business</h3>
-        <p>Starting a business of my own. I'm learning to plan, build, and manage a project end to end alongside my coursework.</p>
       </article>
     </div>
   </section>
@@ -230,7 +225,7 @@ footer{margin-top:96px;padding:28px 0 40px;border-top:1px solid var(--line);disp
       <div class="when">2026 — Present</div>
       <div>
         <h3>Cyclone RoboSub</h3>
-        <p>Member · UC Davis student team that designs and builds an autonomous underwater vehicle (AUV) for the international RoboSub competition.</p>
+        <p>Member · I help build electronics for an autonomous underwater vehicle (AUV) for the international RoboSub competition. I'm working in a group to build a hydrophone PCB, currently researching and choosing components to buy based on cost and performance.</p>
       </div>
     </div>
     <div class="row">
@@ -245,9 +240,9 @@ footer{margin-top:96px;padding:28px 0 40px;border-top:1px solid var(--line);disp
   <section id="skills">
     <div class="sh"><span class="n">04</span><h2>Toolkit</h2></div>
     <div class="skills">
-      <div><h4>Microcontrollers</h4><div class="chips"><span>Arduino Uno</span><span>Raspberry Pi Pico</span></div></div>
-      <div><h4>Hardware</h4><div class="chips"><span>Soldering</span><span>Breadboarding</span><span>Circuit wiring</span><span>Sensors &amp; actuators</span><span>Relays</span><span>Servo &amp; stepper motors</span></div></div>
-      <div><h4>Software</h4><div class="chips"><span>C++ (Arduino)</span><span>Python</span><span>Java</span><span>Processing</span><span>Arduino IDE</span><span>Wi-Fi web server</span><span>App development</span></div></div>
+      <div><h4>Design &amp; CAD</h4><div class="chips"><span>LTspice</span><span>Wiring diagrams</span><span>Pinout tables</span><span>Fusion (basic)</span><span>AutoCAD (learning)</span></div></div>
+      <div><h4>Assembly &amp; test</h4><div class="chips"><span>Soldering</span><span>Perfboard</span><span>Breadboarding</span><span>Circuit wiring</span><span>Multimeter</span><span>Sensors &amp; actuators</span><span>Relays</span><span>Servo &amp; stepper motors</span></div></div>
+      <div><h4>Boards &amp; software</h4><div class="chips"><span>Arduino Uno</span><span>Raspberry Pi Pico</span><span>C++ (Arduino)</span><span>Python</span><span>MATLAB</span><span>Java</span><span>Processing</span></div></div>
     </div>
   </section>
 
